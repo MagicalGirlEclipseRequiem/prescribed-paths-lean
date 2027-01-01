@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this version of the research note and Lean formalization."
+title: "Prescribed paths in graphs with small induced trees"
+type: software
+authors:
+  - name: "MagicalGirlEclipseRequiem"
+version: "1.0.0"
+date-released: 2027-01-02
+repository-code: "https://github.com/MagicalGirlEclipseRequiem/prescribed-paths-lean"
+url: "https://github.com/MagicalGirlEclipseRequiem/prescribed-paths-lean/releases/tag/v1.0.0"
+keywords:
+  - graph theory
+  - induced trees
+  - prescribed vertices
+  - Hamiltonian paths
+  - Lean 4
+preferred-citation:
+  type: manuscript
+  title: "Prescribed paths in graphs with small induced trees"
+  authors:
+    - name: "MagicalGirlEclipseRequiem"
+  year: 2027
+  url: "https://github.com/MagicalGirlEclipseRequiem/prescribed-paths-lean/releases/download/v1.0.0/prescribed-paths.pdf"
